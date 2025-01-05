@@ -15,10 +15,8 @@ let skyIsBlue = true
 ```
 
 
-### In Rust
-[In Rust](https://doc.rust-lang.org/std/primitive.bool.html#:~:text=Primitive%20Type%20bool&text=The%20boolean%20type.,be%20either%20true%20or%20false%20.)
+### [Boolean type in Rust](https://doc.rust-lang.org/std/primitive.bool.html#:~:text=Primitive%20Type%20bool&text=The%20boolean%20type.,be%20either%20true%20or%20false%20.)
 
-[https://doc.rust-lang.org/std/primitive.bool.html#:~:text=Primitive%20Type%20bool&text=The%20boolean%20type.,be%20either%20true%20or%20false%20.](In Rust)
 
 ```rust
 let skyIsBlue = true;
