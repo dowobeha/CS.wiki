@@ -97,7 +97,7 @@
 
 - Types
 	- Enumerated types
-		- Boolean
+		- [[Boolean]]
 	- Numeric types 
 		- Integers
 			- Unsigned integers
