@@ -1,7 +1,8 @@
-A [boolean data type](https://en.wikipedia.org/wiki/Boolean_data_type) is an [[enumeration|enumerated data type]] capable of representing either of two possible Boolean [truth values](https://en.wikipedia.org/wiki/Truth_value): 
+A [boolean data type](https://en.wikipedia.org/wiki/Boolean_data_type) is capable of representing either of two possible Boolean [truth values](https://en.wikipedia.org/wiki/Truth_value): 
 - The value [true](https://en.wikipedia.org/wiki/Truth_value)
 - The value [false](https://en.wikipedia.org/wiki/False_(logic))
 
+Because booleans have exactly two possible values, they are conceptually very similar to an [[enumeration|enumerated data type]].
 ## Boolean types in use
 ### C++
 
