@@ -13,6 +13,8 @@
 
 ## Foundations of computing
 
+(Nice to have, but not strictly required. Very low priority to include. If included, should be covered in 1-2 class periods. Definitely less than 1 week.)
+
 - Foundations of computing
 	- What is a computer?
 		- something that computes (aka calculates)
@@ -54,6 +56,8 @@
 
 ## Representing code
 
+(Nice to have, but is covered in depth in CS 301. Low priority. If covered, should be covered in 1-2 class periods, definitely less than a week.)
+
 - Representing code
 	- Machine code
 		- Instruction set for processor
@@ -74,6 +78,8 @@
 
 ### Building and running code
 
+Needs to be covered, but not necessarily in significant depth. Medium priority. Probably 1-2 class periods.
+
 - Compiling code
 	- Write source code
 	- Compile and link code
@@ -92,13 +98,14 @@
 		- For each line of source code
 			- Run that line of code
 
-
 ## Types
 
+High priority. Should be covered in significant detail. Core content that is needed for all programming assignments.
+
 - Types
-	- Enumerated types
+	- Enumerated types (Medium to high priority)
 		- [[Boolean]]
-	- Numeric types 
+	- Numeric types (High priority)
 		- Integers
 			- Unsigned integers
 				- Natural numbers
@@ -108,28 +115,27 @@
 					- References
 			- Signed integers
 		- Real numbers
-			- Rational numbers
-			- Fixed point representation
-			- Floating point representation
+			- Rational numbers (very low priority)
+			- Fixed point representation (very low priority)
+			- Floating point representation (low priority)
 	- Generics and composite types
-		- Optionals
+		- Optionals (Medium to high priority)
 			- null
 		- Containers
-			- Tuples
-			- Sequential containers
+			- Tuples (Low to medium priority)
+			- Sequential containers (High priority)
 				- Lists
 					- Strings
-			- Associative containers
+			- Associative containers (Medium to high priority)
 				- Dictionaries
 				- Sets
-	- Callable types
-		- Functions
-		- Lambdas
-
+	- Callable types 
+		- Functions (High priority)
+		- Lambdas (Medium to low priority)
 
 ## Programming paradigms
 
-- Programming paradigms
+- Programming paradigms (Low priority. Is covered in depth in a 300 level class)
 	- Declarative
 		- Functional
 		- Logical
@@ -142,6 +148,8 @@
 
 ### Functional programming
 
+Low priority. Is covered later in a 300 level class. Most important aspect is prioritization of immutability.
+
 - Functional programming
 	- Pure functions
 	- Function composition
@@ -150,12 +158,16 @@
 
 ### Logical programming
 
+Lowest priority. If covered, should be in 1-3 slides in a single presentation.
+
 - Logical programming
 	- Declare facts
 	- Declare relationships
 	- Uses logic and unification to deduce truth and values of statements
 
 ### Object-oriented programming
+
+High priority. All topics here should be covered in the CS 201 - CS 202 sequence.
 
 - Object-oriented programming
 	- Encapsulation
@@ -183,6 +195,8 @@
 			- Explicit
 
 ## Control flow structures
+
+High priority.  All topics here should be covered in the CS 201 - CS 202 sequence.
 
 - Program flow and control
 	- Named identifiers
@@ -218,6 +232,8 @@
 
 ### Principles of software design
 
+Medium priority. Should be introduced, but does not need to be covered in much depth, as it will be covered in detail in a 400-level class.
+
 - Basic principles of software design
 	- Modularity
 		- Interface
@@ -228,6 +244,8 @@
 
 ### Other people's code
 
+Medium priority. Students should have some hands-on practice actually doing this.
+
 - Interfacing with existing code
 	- Interface design
 	- Implementing an existing interface
@@ -235,10 +253,14 @@
 
 ### Version control
 
+Highest priority. Must be covered, and should be the 1st or 2nd topic. Immediately needed for all assignments.
+
 - Version control
 	- git
 
 ### Testing and debugging
+
+Medium. Should ideally be covered. Students should have some hands-on practice actually doing this.
 
 - Testing and debugging
 	- Debugging

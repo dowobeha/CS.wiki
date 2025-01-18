@@ -1,0 +1,246 @@
+
+# Fall 2021 - CS 201 topics
+
+- Intro to C++
+	- Lecture 1
+		- Why C++
+		- Hello world
+		- Build process
+	- Lecture 2
+		- Build process, cont.
+		- Using an IDE
+		- C++ program structure
+			- Comments
+			- Preprocessor directives
+			- Ordinary source code
+			- Walk through of Hello world code
+	- Lecture 3
+		- Operators
+			- Precedence
+			- Associativity
+			- Stream insertion
+			- Stream extraction, incl type conversion
+- Flow of control
+	- Lecture 4
+		- Sequential statements
+		- Selection (conditions, if statements)
+		- Iteration (while loops, nested loops)
+	-  Lecture 5
+		- Iteration (for loops, break, continue, don't repeat yourself, do-while)
+	- Lecture 6
+		- Selection (if-else-if, switch-case)
+- Functions
+	- Lecture 7
+		- Functions encapsulate code, are called, then return
+		- Modularity
+		- Defining a function
+			- Function body
+			- Function parameters
+			- Calling a function
+		- Pass-by-value
+		- Member function call syntax
+	- Lecture 8
+		- Function prototypes
+			- Multiple source files
+			- Header files
+		- Getting a value from a function call
+	- Lecture 9
+		- Return from function
+		- Scope and lifetime
+		- Side effects
+			- void functions
+			- Single responsibility principle
+	- Lecture 10
+		- Pass-by-reference
+	- Supplemental
+		- External linkage
+		- Errors
+			- Types of errors
+			- Debugging
+- Types: `int`, `bool`, `auto`, `char`
+	- Lecture 11
+		- return types
+		- int
+		- std::string
+		- const qualified types
+		- bool 
+			- operations (AND, OR, NOT)
+			- concise code
+	- Lecture 12
+		- auto keyword
+		- char
+- Data structures: `std::vector` and `std::string`
+	- Lecture 13
+		- std::vector
+			- header and using
+			- constructing
+			- size() and resize()
+			- square bracket operator
+			- push_back() and pop_back()
+	- Lecture 14
+		- std::vector
+			- initializer lists
+		- Ranged for-each loop
+	- Lecture 15
+		- objects, classes, class template, member functions, dot operator
+		- std::string
+			- size()
+			- concatenation
+			- substrings
+	- Lecture 16
+		- built-in types vs classes
+		- ASCII and char
+		- std::endl vs newline char
+		- std::istringstream
+		- Reading from an input stream
+	- Lecture 17
+		- Input streams and white space
+		- std::cin
+		- std::getline
+- Algorithms: searching and sorting
+	- Lecture 17
+		- What is an algorithm?
+		- Associative data sets
+			- keys and values
+			- create, read, update, delete
+			- parallel vectors (instead of maps)
+		- Searching a data set
+			- sequential search
+	- Lecture 18
+		- Searching a data set
+			- binary search
+				- linear vs logarithmic runtime
+		- Sorting a data set
+			- Insertion sort
+- Numeric types: `int`, `long`, `double`, `std::to_string`
+	- Lecture 19
+		- `int` and `int` literals
+		- `long` and `long` literals
+		- `unsigned` types and `size_t`
+		- `double` and floating-point literals
+		- floating-point arithmetic
+	- Lecture 20
+		- compound assignment operator (`+=` et al)
+		- `std::to_string()` and `std::ostringstream`
+		- formatted output and stream manipulators
+- Structured data: `struct`, `std::pair`, `std::map`
+	- Lecture 21
+		- `struct`
+			- Instance of a struct is an object
+			- Items in a struct are members
+				- global vs local vs member variables
+			- dot syntax for accessing member variables
+			- Curly brace initialization struct instance
+	- Lecture 22
+		- `std::pair`
+			- constructor
+			- comparison of two `std::pair` instances
+			- `std::make_pair()`
+		- `std::tuple`
+	- Lecture 23
+		- `std::map`
+			- Initialization
+			- Insertion using square brackets
+			- Iteration using for-each loop
+			- `erase`, `count`, and `at` methods
+- C++ Standard Library: iterators and `<algorithm>`
+	- Lecture 24
+		- Iterators
+		- `begin()`, `end()`, `+`
+		- STL algorithms using iterators to specify ranges
+	- Lecture 25
+		- Iterators and operators
+			- Dereferencing an iterator
+			- for-each loop as for-loop
+		- `std::sort`, `std::reverse`,  `std::fill`
+		- `std::binary_search`, `std::lower_bound`
+		- don't dereference past the end iterator
+		-  `std::find`, `std::mismatch`
+	- Lecture 26
+		- `std` algorithms that take a function as an argument
+		- lambda functions
+		- `std::find_if`
+	- Lecture 27
+		- Namespaces
+			- `using`
+			- `using namespace`
+		- Random number generation
+			- `std::mt19937`
+			- distributions
+			- `std::shuffle`
+- Files: `std::ofstream` and `std::ifstream`
+	- Lecture 28
+		- Files and directories
+		- Text vs binary files
+		- Sequential vs random access
+		- open, read, write, seek, append, flush, close
+		- `std::ofstream`
+	- Lecture 29
+		- `std::ifstream`
+		- IO errors and EOF
+		- Configuring IO streams
+- Internals: pointers, references, `new`, `delete`
+	- Lecture 30
+		- Pointers are addresses
+			- dereferencing a pointer
+			- address-of operator `&`
+			- "declaration mimics use"
+		- Pointer vs iterator
+		- null pointers
+		- Pointers vs pass-by-reference
+	- Lecture 31
+		- Built-in arrays
+			- Pointer arithmetic
+			- C-style strings
+	- Lecture 32
+		- Memory allocation
+			- static memory allocation
+			- automatic memory allocation on the stack
+			- dynamic memory allocation on the heap
+				- new
+				- delete
+				- arrays
+	- Lecture 36
+		- Binary numbers vs base-10
+		- bits and bytes, kilo-, mega-, giga-
+		- `sizeof`
+		- two's complement
+		- bitwise operations
+- Classes
+	- Lecture 33
+		- Object-oriented programming using `class`
+			- `public` vs `private` members
+			- underscore prefix naming convention for private members
+			- member variables
+			- member functions
+			- getter and setter member functions
+			- member variables in the current object
+	- Lecture 34
+		- Declaring a class before defining it
+		- Constructors
+			- member initialization vs assignment list
+			- default vs other constructors
+				- "most vexing parse"
+		- Aside: two functions can have the same name
+		- `const` variables, parameters, and member functions
+	- Lecture 35
+		- Destructors
+		- Class organization into source vs header files
+
+# Spring 2022 - CS 202 topics 
+- Classes
+- Pointers
+- Streams
+- Binary files
+- Unit testing framework
+- Namespaces
+- Operator overloading
+- Misc
+	- `static`
+	- `friend`
+	- `enum`
+- Exceptions
+- Inheritance
+- Polymorphism
+- Function templates
+- Class templates

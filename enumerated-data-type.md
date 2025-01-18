@@ -1,4 +1,4 @@
-An enumerated data type is a type with a fixed, finite, ordered set of possible values.
+An enumerated data type (enumeration) is a type with a fixed, finite, ordered set of possible values.
 
 In some languages, each enumeration has an **underlying type**. In such languages, each enumerated value has a corresponding value of the underlying type.
 # Examples 
@@ -11,8 +11,8 @@ enum class DayOfWeek {
 	Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
 };
 
-DayOfWeek today = DayOfWeek::Saturday;
-int value = today; // value is the integer 6
+DayOfWeek today = DayOfWeek::Saturday; // value is of type DayOfWeek
+int value = today;                     // value is the integer 6
 ```
 
 In this example, the underlying value of `DayOfWeek::Sunday` is the unsigned integer `0`, while `DayOfWeek::Monday` has underlying integer value `1`, and `DayOfWeek::Saturday` has underlying integer value 6.
@@ -42,15 +42,15 @@ enum DayOfWeek {
 ```
 
 
-In this example, `DayOfWeek` has no underlying type.
+In the examples shown above, `DayOfWeek` has no underlying type.
 
 ```swift
 enum DayOfWeek : Int {
 	case Sunday = 0, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
 }
 
-let today : DayOfWeek = DayOfWeek.Saturday // Value is 
-let value : Int = today.rawValue           // value is 6
+let today : DayOfWeek = DayOfWeek.Saturday // value is of type DayOfWeek
+let value : Int = today.rawValue           // value is the integer 6
 ```
 
 In this example, the underlying raw value of `DayOfWeek.Sunday` is the unsigned integer `0`, while `DayOfWeek.Monday` has raw value `1`, and `DayOfWeek.Saturday` has raw value 6.
