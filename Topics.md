@@ -1,6 +1,7 @@
 
 # Topics
 
+[[Schedule]]
 ## Getting started
 ### Hello world
 
