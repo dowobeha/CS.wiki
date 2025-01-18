@@ -1,16 +1,21 @@
 
 # Topics
 
-## Hello world
+## Getting started
+### Hello world
 
 - [[Hello world]]
-	- Hello world in Python
-	- Hello world in Swift
-	- Hello world in Rust
-	- Hello world in C
-	- Hello world in C++
+	- Hello world in Swift (High priority)
+	- Hello world in Python (Medium priority)
+	- Hello world in C++ (Medium to low priority)
+	- Hello world in Rust (Low priority)
+	- Hello world in C (Low priority)
+### Version control
 
+Highest priority. Must be covered, and should be the 1st or 2nd topic. Immediately needed for all assignments.
 
+- Version control
+	- git
 ## Foundations of computing
 
 (Nice to have, but not strictly required. Very low priority to include. If included, should be covered in 1-2 class periods. Definitely less than 1 week.)
@@ -114,7 +119,7 @@ High priority. Should be covered in significant detail. Core content that is nee
 					- Pointers
 					- References
 			- Signed integers
-		- Real numbers
+		- Real numbers (high priority to cover basics of `double` as a core type)
 			- Rational numbers (very low priority)
 			- Fixed point representation (very low priority)
 			- Floating point representation (low priority)
@@ -135,7 +140,9 @@ High priority. Should be covered in significant detail. Core content that is nee
 
 ## Programming paradigms
 
-- Programming paradigms (Low priority. Is covered in depth in a 300 level class)
+Low priority. Is covered in depth in a 300 level class.
+
+- Programming paradigms 
 	- Declarative
 		- Functional
 		- Logical
@@ -250,13 +257,6 @@ Medium priority. Students should have some hands-on practice actually doing this
 	- Interface design
 	- Implementing an existing interface
 	- Linking and use of existing code
-
-### Version control
-
-Highest priority. Must be covered, and should be the 1st or 2nd topic. Immediately needed for all assignments.
-
-- Version control
-	- git
 
 ### Testing and debugging
 
